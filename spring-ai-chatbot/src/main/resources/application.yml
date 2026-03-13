@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: spring-ai-chatbot
+  ai:
+    openai:
+      api-key: "your_api-key"
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.5

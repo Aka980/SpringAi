@@ -1,0 +1,14 @@
+<div class="app-layout">
+  <!-- Mobile Overlay -->
+  <div class="sidebar-overlay" *ngIf="isSidebarOpen" (click)="closeSidebar()"></div>
+
+  <app-sidebar class="sidebar-container" [class.open]="isSidebarOpen" (closeSidebar)="closeSidebar()"></app-sidebar>
+
+  <main class="main-content">
+    <app-chat-header (toggleSidebar)="toggleSidebar()"></app-chat-header>
+    <app-message-list></app-message-list>
+    <div class="input-container-wrapper">
+      <app-chat-input></app-chat-input>
+    </div>
+  </main>
+</div>

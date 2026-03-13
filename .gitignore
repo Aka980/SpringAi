@@ -1,0 +1,27 @@
+# Angular
+ai-chat-frontend/node_modules/
+ai-chat-frontend/dist/
+ai-chat-frontend/.angular/
+ai-chat-frontend/coverage/
+ai-chat-frontend/.cache/
+
+# Spring Boot
+spring-ai-chatbot/target/
+*.class
+*.log
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
